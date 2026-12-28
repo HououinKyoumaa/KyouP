@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.2",
-    "notes":  "- Reproductor con gestos táctiles (doble toque ±10s, brillo, volumen, 2x al mantener presionado y pinch-to-zoom).\n- Cambio de idioma y servidor sin salir del reproductor.\n- Esqueletos de carga (Shimmer), animaciones Hero y encabezado inmersivo.\n- Mi Lista (Favoritos), progreso por episodio (Visto) y quitar títulos de Continuar Viendo.\n- Scroll infinito y filtro por género en Películas y Series.\n- Historial de búsquedas recientes e idioma de audio preferido en Ajustes.\n- Caché en memoria para navegación más rápida y aviso discreto de actualizaciones.",
-    "download_url":  "https://github.com/HououinKyoumaa/KyouP/releases/download/1.0.2/KyouPelis.apk",
-    "size":  23630063
+    "version":  "1.0.3",
+    "notes":  "- Paginación clásica en Películas, Series y Géneros con lista desplegable para saltar a cualquier página al tocar el número de página.\n- Filtrado por años reparado (1950 a la actualidad) con ordenamiento y paginación.\n- Filmografía completa de actores al tocar cualquier integrante del reparto (foto, biografía, datos y catálogo).\n- Portadas visuales con cantidad de títulos en la sección y selector de Géneros.",
+    "download_url":  "https://github.com/HououinKyoumaa/KyouP/releases/download/1.0.3/KyouPelis.apk",
+    "size":  23696039
 }
