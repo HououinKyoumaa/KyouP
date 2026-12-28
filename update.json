@@ -1,7 +1,6 @@
 {
-  "version": "1.0.1",
-  "notes": "- Reanudación instantánea en el mismo servidor y minuto exacto.\n- Miniaturas de episodios en Continuar Viendo.\n- Corrección en títulos de capítulos.\n- Sistema de actualización automática.",
-  "download_url": "https://github.com/HououinKyoumaa/KyouP/releases/download/1.0.1/KyouPelis.apk",
-  "size": 23498247
-  
+    "version":  "1.0.2",
+    "notes":  "- Reproductor con gestos táctiles (doble toque ±10s, brillo, volumen, 2x al mantener presionado y pinch-to-zoom).\n- Cambio de idioma y servidor sin salir del reproductor.\n- Esqueletos de carga (Shimmer), animaciones Hero y encabezado inmersivo.\n- Mi Lista (Favoritos), progreso por episodio (Visto) y quitar títulos de Continuar Viendo.\n- Scroll infinito y filtro por género en Películas y Series.\n- Historial de búsquedas recientes e idioma de audio preferido en Ajustes.\n- Caché en memoria para navegación más rápida y aviso discreto de actualizaciones.",
+    "download_url":  "https://github.com/HououinKyoumaa/KyouP/releases/download/1.0.2/KyouPelis.apk",
+    "size":  23630063
 }
