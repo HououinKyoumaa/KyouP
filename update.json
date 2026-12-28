@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.3",
-    "notes":  "- Paginación clásica en Películas, Series y Géneros con lista desplegable para saltar a cualquier página al tocar el número de página.\n- Filtrado por años reparado (1950 a la actualidad) con ordenamiento y paginación.\n- Filmografía completa de actores al tocar cualquier integrante del reparto (foto, biografía, datos y catálogo).\n- Portadas visuales con cantidad de títulos en la sección y selector de Géneros.",
-    "download_url":  "https://github.com/HououinKyoumaa/KyouP/releases/download/1.0.3/KyouPelis.apk",
-    "size":  23696039
+    "version":  "1.0.4",
+    "notes":  "- Detalles enriquecidos: Más títulos similares, botón Ver Tráiler, Director/Creador tocable, chips de género tocables, descripción y fecha por episodio, y marcar capítulos o temporada como visto.\n- Reproductor mejorado: tarjeta de cuenta regresiva para el siguiente episodio, lista de episodios dentro del reproductor y botón Saltar Intro (+85s).\n- Exploración: buscador y directorio de Actores, pantalla completa de Mi Lista con filtros, botón Sorpréndeme y encabezados Ver todo en Inicio.\n- Ajustes: limpiar caché de portadas con tamaño ocupado.",
+    "download_url":  "https://github.com/HououinKyoumaa/KyouP/releases/download/1.0.4/KyouPelis.apk",
+    "size":  23828155
 }
